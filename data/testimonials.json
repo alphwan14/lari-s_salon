@@ -1,0 +1,25 @@
+[
+  {
+    "id": "t1",
+    "name": "Fatma",
+    "rating": 5,
+    "comment": "Service ni poa sana! I loved my braids.",
+    "image": "/images/testimonials/fatma.jpg"
+  },
+  {
+    "id": "t2",
+    "name": "Brian",
+    "rating": 4,
+    "comment": "Quick and professional. Will return!",
+    "image": "/images/testimonials/brian.jpg"
+  },
+  {
+    "id": "t3",
+    "name": "Zainab",
+    "rating": 5,
+    "comment": "Affordable and stylish. Asante sana!",
+    "image": "/images/testimonials/zainab.jpg"
+  }
+]
+
+

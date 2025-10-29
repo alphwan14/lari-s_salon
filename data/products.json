@@ -1,0 +1,36 @@
+[
+  {
+    "id": "braid-extensions",
+    "name": "Braid Extensions",
+    "brand": "AfroBeauty",
+    "price": 800,
+    "category": "Braids",
+    "image": "/images/products/braid-extensions.jpg"
+  },
+  {
+    "id": "human-hair-wig",
+    "name": "Human Hair Wig",
+    "brand": "Nairobi Luxe",
+    "price": 12000,
+    "category": "Wig",
+    "image": "/images/products/wig.jpg"
+  },
+  {
+    "id": "rasta-hair",
+    "name": "Rasta Hair",
+    "brand": "Coast Styles",
+    "price": 650,
+    "category": "Rasta",
+    "image": "/images/products/rasta.jpg"
+  },
+  {
+    "id": "styling-gel",
+    "name": "Styling Gel",
+    "brand": "Mombasa Hold",
+    "price": 350,
+    "category": "Gel",
+    "image": "/images/products/gel.jpg"
+  }
+]
+
+

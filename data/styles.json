@@ -1,0 +1,56 @@
+[
+  {
+    "id": "braids-box",
+    "name": "Box Braids",
+    "price": 3500,
+    "durationMinutes": 180,
+    "type": "Braids",
+    "rating": 4.7,
+    "image": "/styles/box-braids.jpg"
+  },
+  {
+    "id": "cornrows-classic",
+    "name": "Classic Cornrows",
+    "price": 2000,
+    "durationMinutes": 90,
+    "type": "Cornrows",
+    "rating": 4.5,
+    "image": "/styles/cornrows.jpg"
+  },
+  {
+    "id": "weave-install",
+    "name": "Weave Install",
+    "price": 4500,
+    "durationMinutes": 120,
+    "type": "Weaves",
+    "rating": 4.6,
+    "image": "/styles/weave.jpg"
+  },
+  {
+    "id": "locs-retwist",
+    "name": "Dreadlocks Retwist",
+    "price": 3000,
+    "durationMinutes": 150,
+    "type": "Locs",
+    "rating": 4.8,
+    "image": "/styles/locs.jpg"
+  },
+  {
+    "id": "kids-braids",
+    "name": "Kids Braids",
+    "price": 1800,
+    "durationMinutes": 100,
+    "type": "Kids",
+    "rating": 4.4,
+    "image": "/styles/kids.jpg"
+  },
+  {
+    "id": "twists-senegalese",
+    "name": "Senegalese Twists",
+    "price": 3800,
+    "durationMinutes": 160,
+    "type": "Twists",
+    "rating": 4.6,
+    "image": "/styles/twists.jpg"
+  }
+]

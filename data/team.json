@@ -1,0 +1,31 @@
+[
+  {
+    "id": "lari",
+    "name": "Lari Mwende",
+    "specialty": "Braids & Weaves",
+    "experienceYears": 7,
+    "rating": 4.8,
+    "bio": "Founder of Lari's Salon. Passionate about modern trends and client care.",
+    "image": "/images/team/lari.jpg"
+  },
+  {
+    "id": "amina",
+    "name": "Amina Ali",
+    "specialty": "Kids Styles & Cornrows",
+    "experienceYears": 5,
+    "rating": 4.6,
+    "bio": "Patient and creative stylist for kids and family.",
+    "image": "/images/team/amina.jpg"
+  },
+  {
+    "id": "kevo",
+    "name": "Kevin Otieno",
+    "specialty": "Dreadlocks & Twists",
+    "experienceYears": 6,
+    "rating": 4.7,
+    "bio": "Locs specialist with eye for detail.",
+    "image": "/images/team/kevin.jpg"
+  }
+]
+
+
