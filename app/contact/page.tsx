@@ -30,8 +30,8 @@ export default function ContactPage() {
             <div className="card p-5">
               <h3 className="font-semibold">Quick Links</h3>
               <div className="mt-3 grid gap-2 text-sm">
-                <a href="tel:+254700000000" className="inline-flex items-center gap-2 text-gray-700 hover:text-gray-900"><Phone size={16}/> +254 700 000 000</a>
-                <a href="https://wa.me/254700000000" target="_blank" className="inline-flex items-center gap-2 text-gray-700 hover:text-gray-900"><MessageCircle size={16}/> WhatsApp</a>
+                <a href="tel:+254769196669" className="inline-flex items-center gap-2 text-gray-700 hover:text-gray-900"><Phone size={16}/> +254 700 000 000</a>
+                <a href="https://wa.me/254769196669" target="_blank" className="inline-flex items-center gap-2 text-gray-700 hover:text-gray-900"><MessageCircle size={16}/> WhatsApp</a>
                 <div className="flex items-center gap-3 pt-2">
                   <a href="#" className="text-gray-600 hover:text-gray-900" aria-label="Instagram"><Instagram/></a>
                   <a href="#" className="text-gray-600 hover:text-gray-900" aria-label="Facebook"><Facebook/></a>

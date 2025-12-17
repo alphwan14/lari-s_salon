@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/Button'
 import { motion } from 'framer-motion'
 import { Star, Clock } from 'lucide-react'
 import { useState } from 'react'
+import { formatPrice } from '@/utils/formatPrice'
 
 export function FeaturedStyles() {
   const featured = styles.slice(0, 6)
@@ -103,7 +104,7 @@ export function FeaturedStyles() {
                           </span>
                         </div>
                         <div className="text-lg font-bold text-brand-600">
-                          KES {style.price.toLocaleString()}
+                          {formatPrice(style as any)}
                         </div>
                       </div>
                     </div>

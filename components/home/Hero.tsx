@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import { Button } from '@/components/ui/Button'
 import { motion } from 'framer-motion'
-import Link from 'next/link'
+import { ClickableLink } from '@/components/ui/ClickableLink'
 import { Sparkles, Scissors } from 'lucide-react'
 
 export function Hero() {
@@ -76,23 +76,23 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mt-6 sm:mt-8 px-2 sm:px-0"
           >
-            <Link href="/booking" className="w-full sm:w-auto">
-              <Button 
-                size="lg" 
+            <ClickableLink href="/booking" trackCurrentPage className="w-full sm:w-auto">
+              <Button
+                size="lg"
                 className="w-full sm:w-auto bg-gradient-to-r from-brand-500 to-accent-500 hover:from-brand-600 hover:to-accent-600 text-white px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-xl sm:rounded-2xl shadow-elegant transform hover:scale-105 active:scale-95 transition-all duration-300"
               >
                 Book Your Transformation
               </Button>
-            </Link>
-            <Link href="/services" className="w-full sm:w-auto">
-              <Button 
+            </ClickableLink>
+            <ClickableLink href="/services" trackCurrentPage className="w-full sm:w-auto">
+              <Button
                 variant="outline"
                 size="lg"
-                className="w-full sm:w-auto border-2 border-white text-white hover:bg-white hover:text-brand-700 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-xl sm:rounded-2xl backdrop-blur-sm transition-all duration-300"
+                className="w-full sm:w-auto border-2 border-white text-white bg-transparent hover:bg-white/10 hover:text-white hover:border-white/80 focus:bg-white/10 focus:text-white focus:border-white/80 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-xl sm:rounded-2xl backdrop-blur-sm transition-all duration-300"
               >
                 Explore Services
               </Button>
-            </Link>
+            </ClickableLink>
           </motion.div>
 
           {/* Stats Section */}

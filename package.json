@@ -10,12 +10,14 @@
     "fetch:images": "node scripts/fetch-images.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^1.6.1",
     "clsx": "2.1.1",
     "framer-motion": "11.2.10",
     "lucide-react": "0.453.0",
     "next": "14.2.5",
     "react": "18.2.0",
     "react-dom": "18.2.0",
+    "resend": "^6.6.0",
     "tailwind-merge": "2.5.2"
   },
   "devDependencies": {

@@ -29,6 +29,9 @@
       ],
       "@/lib/*": [
         "lib/*"
+      ],
+      "@/utils/*": [
+        "utils/*"
       ]
     },
     "incremental": true,

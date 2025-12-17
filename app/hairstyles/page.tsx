@@ -4,6 +4,7 @@ import { Section } from '@/components/Section'
 import Image from 'next/image'
 import { Card, CardContent, CardHeader, Badge } from '@/components/ui/Card'
 import { useMemo, useState } from 'react'
+import { formatPrice } from '@/utils/formatPrice'
 
 const types = Array.from(new Set(styles.map(s => s.type)))
 
@@ -54,7 +55,7 @@ export default function HairstylesPage() {
                 <div className="flex items-start justify-between">
                   <div>
                     <h3 className="font-semibold">{s.name}</h3>
-                    <p className="mt-1 text-sm text-gray-600">KES {s.price.toLocaleString()} • {Math.round(s.durationMinutes / 60)}h</p>
+                    <p className="mt-1 text-sm text-gray-600">{formatPrice(s as any)} • {Math.round(s.durationMinutes / 60)}h</p>
                   </div>
                   <Badge>{s.type}</Badge>
                 </div>
